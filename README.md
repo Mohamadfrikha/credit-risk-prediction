@@ -186,6 +186,3 @@ pytest -v
 
 GitHub: [Mohamadfrikha](https://github.com/Mohamadfrikha)
 
-## License
-
-No license has been specified for this project.
